@@ -20,7 +20,17 @@ function App() {
   }
   return (
     <div className="page-content">
-      <header>Memory Card Game</header>
+      <div className="container">
+        <header className={isGameStarted ? "game" : ""}>
+          <h1>Memory Card Game</h1>
+          {isGameStarted && (
+            <div className="info">
+              <div className="score">Score: 0</div>
+              <div className="record">Record: 0</div>
+            </div>
+          )}
+        </header>
+      </div>
       {!isGameStarted && (
         <div className="welcome-page">
           <WelcomePage

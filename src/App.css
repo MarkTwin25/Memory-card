@@ -2,16 +2,48 @@
   flex: 1;
   display: flex;
   flex-direction: column;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 15px;
 }
 
 .container {
-  max-width: 1000px;
+  max-width: 1100px;
 }
 
 header {
+  margin-top: 50px;
+  margin-bottom: 25px;
+}
+
+header h1 {
   font-weight: 700;
   font-size: 4rem;
-  margin-bottom: 25px;
   text-align: center;
-  margin-top: 50px;
+}
+
+header.game {
+  h1 {
+    font-size: 1.5rem;
+    align-self: center;
+    justify-self: center;
+  }
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  .info {
+    display: flex;
+    gap: 15px;
+  }
+
+  .info div {
+    border: 3px solid var(--color);
+    padding: 5px;
+    border-radius: 10px;
+    font-weight: 800;
+    text-align: center;
+  }
 }
