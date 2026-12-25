@@ -9,6 +9,7 @@
   --font-family: "IBM Plex Mono";
   --color: #ffcb05;
   --secondary-color: #3b83f7;
+  --not-selected-color: #284778;
 }
 
 body {

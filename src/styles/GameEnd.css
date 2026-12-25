@@ -1,0 +1,91 @@
+.game-end .container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.game-end .container h1 {
+  font-size: 3rem;
+  color: var(--secondary-color);
+}
+
+.game-end .container h2,
+.game-end .container h3 {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+.game-end .container p {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--secondary-color);
+}
+
+.game-end .container .cards-collected {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.game-end .container .cards-collected .card-collected {
+  border: 2px solid var(--not-selected-color);
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 900;
+  cursor: pointer;
+  transition: all ease-out 200ms;
+  padding: 5px;
+}
+
+.card-collected:nth-child(even) {
+  transform: rotate(5deg);
+}
+
+.card-collected:nth-child(odd) {
+  transform: rotate(-5deg);
+}
+
+.game-end .container .cards-collected .card-collected:hover {
+  border: 2px solid var(--secondary-color);
+}
+
+.card-collected .card-container {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.card-collected .card-container img {
+  height: 100%;
+  width: 100%;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: var(--color);
+}
+
+.card-collected:hover {
+  transform: scale(1.1) rotate(0deg);
+  z-index: 10;
+}
+
+.game-end .container .play-again {
+  align-self: center;
+  margin-top: 25px;
+  background-color: var(--secondary-color);
+  padding: 15px;
+  border-radius: 5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all ease-out 200ms;
+  font-size: 1.2rem;
+  border: none;
+  color: var(--color);
+  font-family: inherit;
+}
+
+.play-again:hover {
+  transform: scale(1.1);
+}

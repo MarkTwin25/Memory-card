@@ -5,12 +5,11 @@ export default function WelcomePage({
   changeRegion,
   level,
   changeLevel,
-  isGameStarted,
   changeIsGameStarted,
 }) {
   return (
     <>
-      <div className={isGameStarted ? "container out" : "container"}>
+      <div className="container">
         <div className="choose-region">
           <h2>Choose your region:</h2>
           <div className="regions">
