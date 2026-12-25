@@ -8,6 +8,9 @@ A simple memory card game built with React and Vite. The cards feature Pokémon 
 
 [Watch the full demo video (MP4)](docs/demo.mp4)
 
+## Try It!
+[Memory Card Game](https://memory-card-rho-weld.vercel.app/)
+
 ## How to Play
 
 1. Choose a region: **Kanto**, **Johto**, or **Hoenn**.
