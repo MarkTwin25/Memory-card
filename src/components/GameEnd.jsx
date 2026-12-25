@@ -25,7 +25,7 @@ export default function GameEnd({
               <div className="card-container">
                 <img src={card.img} alt="" />
               </div>
-              <div className="num">{card.id}</div>
+              <div className="num">#{card.id}</div>
             </div>
           ))}
         </div>

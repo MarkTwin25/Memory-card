@@ -13,7 +13,7 @@ export default function Game({ pokemons, pickCard }) {
             <div className="card-container">
               <img src={pokemon.img} alt="" />
             </div>
-            <div className="num">{pokemon.id}</div>
+            <div className="num">#{pokemon.id}</div>
           </div>
         ))}
       </div>
