@@ -1,16 +1,68 @@
-# React + Vite
+# Memory Card Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple memory card game built with React and Vite. The cards feature Pokémon from different regions, fetched from the [PokéAPI](https://pokeapi.co/).
 
-Currently, two official plugins are available:
+## Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Gameplay demo](docs/demo.gif)
 
-## React Compiler
+[Watch the full demo video (MP4)](docs/demo.mp4)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How to Play
 
-## Expanding the ESLint configuration
+1. Choose a region: **Kanto**, **Johto**, or **Hoenn**.
+2. Choose a difficulty level:
+   - **Easy:** 3 cards
+   - **Medium:** 6 cards
+   - **Hard:** 9 cards
+3. Click a card to collect it — but be careful, the cards shuffle after every click!
+4. Don't click the same Pokémon twice. If you do, the game ends.
+5. Collect all cards to win.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Your high score is saved in the browser with `localStorage`.
+
+## Tech Stack
+
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [PokéAPI](https://pokeapi.co/)
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Run the linter:
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── WelcomePage.jsx   # Region and level selection
+│   ├── Game.jsx          # Card grid
+│   └── GameEnd.jsx       # Win/lose screen
+├── styles/               # Component styles
+├── assets/               # Images
+├── App.jsx               # Main game logic
+└── main.jsx              # App entry point
+```
