@@ -1,3 +1,4 @@
+import pokeball from "./assets/pokeball.png";
 import "./App.css";
 import Game from "./components/Game";
 import GameEnd from "./components/GameEnd";
@@ -204,7 +205,7 @@ function App() {
 
       <div className={`loader ${!loaderActive ? "hidden" : ""}`}>
         <div className="loader-container">
-          <img src="src/assets/pokeball.png" alt="" />
+          <img src={pokeball} alt="pokeball" />
         </div>
       </div>
     </div>

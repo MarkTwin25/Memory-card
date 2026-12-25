@@ -1,3 +1,6 @@
+import kanto from "../assets/Kanto.jpg";
+import johto from "../assets/Johto.jpg";
+import hoenn from "../assets/Hoenn.jpg";
 import "../styles/WelcomePage.css";
 
 export default function WelcomePage({
@@ -18,8 +21,8 @@ export default function WelcomePage({
                 <img
                   className={region === "Kanto" ? "selected" : ""}
                   onClick={() => changeRegion("Kanto")}
-                  src="src/assets/Kanto.jpg"
-                  alt=""
+                  src={kanto}
+                  alt="kanto"
                 />
               </div>
               <p>Kanto</p>
@@ -29,8 +32,8 @@ export default function WelcomePage({
                 <img
                   className={region === "Johto" ? "selected" : ""}
                   onClick={() => changeRegion("Johto")}
-                  src="src/assets/Johto.jpg"
-                  alt=""
+                  src={johto}
+                  alt="johto"
                 />
               </div>
               <p>Johto</p>
@@ -40,8 +43,8 @@ export default function WelcomePage({
                 <img
                   className={region === "Hoenn" ? "selected" : ""}
                   onClick={() => changeRegion("Hoenn")}
-                  src="src/assets/Hoenn.jpg"
-                  alt=""
+                  src={hoenn}
+                  alt="hoenn"
                 />
               </div>
               <p>Hoenn</p>
